@@ -1,0 +1,11 @@
+﻿Source and stage,Distinct source documents/comments,Rows,Interpretation
+Article metadata,"1,179","1,179",Texts available in the retained metadata package
+Cleaned article finding input,"1,057","3,600",Finding-level input to article preparation
+Article findings retained for analysis,"1,053","3,515",Assembled documents meeting the content and length criteria
+Prepared municipal comment input,565,565,Contributions supplied to comment processing
+Completed municipal finding table,502,734,Municipal comments represented by retained findings
+Prepared article-comment input,"3,574","3,574",Comments linked to 398 articles in the model-input table
+Article comments represented in the combined table,"1,979","2,362","Includes finding, no-finding and irrelevant statuses"
+Article-comment finding subset,526,909,Finding rows retained for substantive comment analysis
+"Combined comment table, all statuses","2,481","3,096",Municipal and article-comment records together
+Combined comment finding subset,"1,028","1,643",734 municipal and 909 article-comment findings
